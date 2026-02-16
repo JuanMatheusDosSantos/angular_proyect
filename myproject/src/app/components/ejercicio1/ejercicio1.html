@@ -1,0 +1,36 @@
+<h2>Ejercicio 3: Estructura del proyecto</h2>
+<h3>Explica brevemente la funcion de los siguientes archivos</h3>
+<h4>src/app/app.component.ts</h4>
+<p>
+  el app.component.ts (app.ts en angular 20) es el corazon del proyecto:
+  alli importaras cada componente del proyecto y lo colocaras en el import del array imports de la funcion component
+  para asi mostrarlo en el projecto principal
+</p>
+<h4>src/main.ts</h4>
+<p>
+  es la entrada principal de angular, actua como la mecha para encender la ejecucion de la aplicacion
+  al llamar a la funcion platformBrowserDynamic().bootstrapModule(AppModule)
+</p>
+<h4>angular.json</h4>
+<p>
+  es el archivo de configuracion principal para proyectos creados con angular CLI
+  Actua como el control maestro del proyecto, proporcionando la configuracion necesaria para compilar, servir y
+  optimizar la aplicacion
+</p>
+<h4>package.json</h4>
+<p>
+  actua como un manifiesto del proyecto conteniendo informacion esencial sobre su configuracion y dependencias
+</p>
+<h2>
+  Ejercicio 4: Servidor de desarrollo
+</h2>
+<h4>
+  Inicia el servidor de desarrollo y explica qué ocurre cuando cambias
+  app.component.html .
+  Cualquier cambio en app.component.html se reflejará automáticamente en
+  el navegador sin necesidad de recargar la página.
+</h4>
+<p>
+  Cualquier cambio en el app.html (o app.component.html) conllevara que se accione una funcion que hace que angular
+  procese otra vez todo el codigo, y mostrando el cambio si es necesario
+</p>

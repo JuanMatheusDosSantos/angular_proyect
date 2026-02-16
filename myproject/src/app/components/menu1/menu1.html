@@ -1,0 +1,9 @@
+<p>menu1 works!</p>
+<h1>{{ title }}</h1>
+<img [src]="image" alt="tabibito" style="width: 10%">
+<button (click)="function()">Haz click</button>
+<button (click)="sayHello('pepe')">Saluda</button><br>
+<!--<input (input)="updateText($event)">-->
+<!--<p>{{mensaje}}</p>-->
+<input (input)="updateText($event)" placeholder="Escribe algo">
+<p>{{ mensaje() }}</p>
